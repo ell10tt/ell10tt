@@ -1,65 +1,55 @@
-# 👋 Hey, I’m Vlad
+# Hey, I’m Vlad 👋
 
-🎓 Front-End Developer Student  
-🧩 I build interfaces, then take them apart to understand why they work.
+**Front-end developer student at Noroff · Sømna, Norway**
 
-I study frontend development and focus on clarity:  
-clear layout, clear logic, clear interaction.  
-I like when code is readable a month later and interfaces don’t need explanations.
+I build interfaces, then take them apart to understand why they work.  
+I like layouts that make sense at a glance and code I can come back to a month later.
 
 ---
 
 ## 🧩 Tech Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white)
+**Languages**
+
+![HTML](https://img.shields.io/badge/HTML-20242A?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-20242A?style=for-the-badge&logo=css&logoColor=663399)
+![JavaScript](https://img.shields.io/badge/JavaScript-20242A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-20242A?style=for-the-badge&logo=typescript&logoColor=3178C6)
+
+**Frameworks & styling**
+
+![React](https://img.shields.io/badge/React-20242A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-20242A?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-20242A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-20242A?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+
+**Design, tooling & testing**
+
+![Figma](https://img.shields.io/badge/Figma-20242A?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Vite](https://img.shields.io/badge/Vite-20242A?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![Git](https://img.shields.io/badge/Git-20242A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-20242A?style=for-the-badge&logo=github&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-20242A?style=for-the-badge&logo=vitest&logoColor=6E9F18)
+![Playwright](https://img.shields.io/badge/Playwright-20242A?style=for-the-badge)
 
 ---
 
-## 🔭 Current Focus
+## 🔭 What I’m Working On
 
-![Learning](https://img.shields.io/badge/Learning-JavaScript-yellow?style=flat-square)
-![Frontend](https://img.shields.io/badge/Frontend-Architecture-blue?style=flat-square)
-![UI](https://img.shields.io/badge/UI-UX%20Thinking-purple?style=flat-square)
-
-• Reworking old projects to see what I’d do differently now  
-• Building portfolio projects with real structure, not just visuals  
-• Practicing frontend decisions instead of just syntax  
-
----
+- **Interfaces:** turning Figma designs into responsive pages that work with a keyboard, not just a mouse.
+- **Application logic:** connecting REST APIs, keeping state predictable, and handling loading, empty, and error states.
+- **Code quality:** catching regressions with tests and keeping the next change easy to make.
 
 ## 🌱 What I’m Exploring
 
-![JS](https://img.shields.io/badge/JavaScript-How%20Things%20Actually%20Work-green?style=flat-square)
-![Design](https://img.shields.io/badge/UI%20Design-Why%20This%20Feels%20Right-pink?style=flat-square)
-![Clean Code](https://img.shields.io/badge/Code-Readable%20Before%20Clever-lightgrey?style=flat-square)
-
-• Breaking UI into understandable parts  
-• Writing code that explains itself  
-• Turning designs into interfaces that behave well  
+I’m also interested in the other side of software: what happens when something breaks and a real person needs help. I’m building my knowledge of Windows troubleshooting, Microsoft 365, and IT support alongside front-end development.
 
 ---
 
-## 🤝 Open to Collaboration
+## 🤝 Say Hello
 
-![Open Source](https://img.shields.io/badge/Open%20Source-Beginner%20Friendly-brightgreen?style=flat-square)
-![Frontend](https://img.shields.io/badge/Frontend-Real%20Projects-blue?style=flat-square)
+I’m open to junior front-end and IT support opportunities around Brønnøysund, and to collaborating on small tools that solve a real problem.
 
-I’m interested in small, honest projects where  
-learning happens naturally—through mistakes and iteration.
+[![Email Vlad](https://img.shields.io/badge/Email-Say_hello-FF8A3D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ser1kovlad1slav@gmail.com)
 
----
-
-## 📫 Contact
-
-![GitHub](https://img.shields.io/badge/GitHub-ell10tt-black?style=for-the-badge&logo=github)
-![Email](https://img.shields.io/badge/Email-ser1kovlad1slav@gmail.com-red?style=for-the-badge&logo=gmail)
-
----
-
-⚡ **Side note**  
-I trust simple solutions. If something looks complex, I try to make it quieter.
+> If something looks complex, I try to make it quieter.
